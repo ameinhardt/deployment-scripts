@@ -1,0 +1,6 @@
+node_modules*
+dist/
+*.code-workspace
+.env**.local
+.DS_Store
+.pnpm-store
